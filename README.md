@@ -1,5 +1,4 @@
-rouennes's
-WATER SHADER ZONES
+WATER SHADER ZONES, by rouennes
 ==================
 
 What is this?
